@@ -3,22 +3,125 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Слайдер</title>
+    <title>Nova Pulse — интерфейс в стиле iOS 26</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="slider-container">
-        <div class="slider">
-            <img id="slider-image" src="img/image1.jpeg" alt="Картинка">
-        </div>
-        <div class="controls">
-            <button id="prev-btn">&lt;</button>
-            <span id="image-counter">Изображение 1 из 5</span>
-            <button id="next-btn">&gt;</button>
-        </div>
-        <div class="indicators">
-        </div>
+    <div class="app-shell">
+        <header class="top-bar">
+            <div class="brand">
+                <span class="brand-icon">◎</span>
+                <div>
+                    <p class="brand-title">Nova Pulse</p>
+                    <p class="brand-subtitle">Панель здоровья и привычек</p>
+                </div>
+            </div>
+            <div class="top-actions">
+                <button class="pill">Поделиться</button>
+                <button class="pill primary">Записать данные</button>
+            </div>
+        </header>
+
+        <section class="hero">
+            <div class="hero-card">
+                <div>
+                    <p class="hero-label">Сегодня</p>
+                    <h1 class="hero-title">Энергия в балансе</h1>
+                    <p class="hero-text">Сохраняйте плавный ритм дня, фиксируйте привычки и следите за восстановлением.</p>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <p class="stat-title">Пульс</p>
+                        <p class="stat-value">72 <span>уд/мин</span></p>
+                    </div>
+                    <div class="stat">
+                        <p class="stat-title">Сон</p>
+                        <p class="stat-value">7ч 34м</p>
+                    </div>
+                    <div class="stat">
+                        <p class="stat-title">Активность</p>
+                        <p class="stat-value">82%</p>
+                    </div>
+                </div>
+            </div>
+            <div class="time-card">
+                <p class="time-label">Текущее время</p>
+                <p class="time-value" id="time">--:--</p>
+                <p class="time-hint">Синхронизировано с устройством</p>
+            </div>
+        </section>
+
+        <section class="grid">
+            <article class="glass-card">
+                <div class="card-header">
+                    <h2>Сценарии дня</h2>
+                    <span class="chip">AI</span>
+                </div>
+                <ul class="list">
+                    <li><span class="dot"></span>Утренняя дыхательная сессия — 5 минут</li>
+                    <li><span class="dot"></span>Режим фокуса для работы — 2 часа</li>
+                    <li><span class="dot"></span>Прогулка перед закатом — 30 минут</li>
+                </ul>
+                <button class="pill ghost">Запустить сценарий</button>
+            </article>
+
+            <article class="glass-card progress-card">
+                <div class="card-header">
+                    <h2>Привычки</h2>
+                    <span class="chip">3/5</span>
+                </div>
+                <div class="progress">
+                    <div class="progress-track">
+                        <div class="progress-fill" id="progress-fill"></div>
+                    </div>
+                    <p class="progress-text" id="progress-text">60% выполнено</p>
+                </div>
+                <div class="tags">
+                    <span>Вода</span>
+                    <span>Растяжка</span>
+                    <span>Медитация</span>
+                </div>
+            </article>
+
+            <article class="glass-card">
+                <div class="card-header">
+                    <h2>Восстановление</h2>
+                    <span class="chip">Стабильно</span>
+                </div>
+                <div class="recovery">
+                    <div>
+                        <p class="metric">Температура</p>
+                        <p class="metric-value">36.6°</p>
+                    </div>
+                    <div>
+                        <p class="metric">Стресс</p>
+                        <p class="metric-value">Низкий</p>
+                    </div>
+                    <div>
+                        <p class="metric">Гидратация</p>
+                        <p class="metric-value">89%</p>
+                    </div>
+                </div>
+                <p class="hint">Совет: попробуйте 5 минут релаксации, чтобы закрепить эффект.</p>
+            </article>
+        </section>
+
+        <section class="glass-banner">
+            <div>
+                <h2>Виртуальный тренер</h2>
+                <p>Новый голос подсказывает, когда стоит снизить темп и когда можно добавить нагрузку.</p>
+            </div>
+            <button class="pill primary">Подключить</button>
+        </section>
+
+        <footer class="dock">
+            <button class="dock-item active">Главная</button>
+            <button class="dock-item">Статистика</button>
+            <button class="dock-item">Тренировки</button>
+            <button class="dock-item">Профиль</button>
+        </footer>
     </div>
+
     <script src="script.js"></script>
 </body>
 </html>
